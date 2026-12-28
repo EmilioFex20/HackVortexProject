@@ -1,12 +1,9 @@
 "use client"
 import React from "react"
 import { useSearchParams } from "next/navigation"
-export default function Animals({params,SearchParams}:{
+export default function Animals({params}:{
     params:{
         animalId:string
-    },
-    SearchParams:{
-        name: string
     }
 }){
     const searchParams = useSearchParams();
